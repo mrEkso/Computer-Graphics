@@ -1,0 +1,15 @@
+﻿.vs/
+build/
+**/*.ipch
+**/*.obj
+**/*.pdb
+**/*.pch
+**/*.ilk
+**/*.log
+**/*.tlog
+**/*.vcxproj.user
+CMakeFiles/
+CMakeCache.txt
+*.sdf
+*.opensdf
+*.VC.db
